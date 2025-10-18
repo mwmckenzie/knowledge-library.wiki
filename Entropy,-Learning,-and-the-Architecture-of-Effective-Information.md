@@ -1,10 +1,3 @@
-Perfect — here’s a **true long-form essay** version, written in clean Markdown prose.
-It keeps the scientific accuracy of the earlier drafts but flows like a reflective piece in *The Atlantic* or *Nautilus*.
-
----
-
-# **Entropy, Learning, and the Architecture of Knowing**
-
 When Claude Shannon published *A Mathematical Theory of Communication* in 1948, he wasn’t trying to explain consciousness, cognition, or learning. He was trying to solve a practical problem: how to transmit messages accurately over noisy telephone lines. Yet the concept he introduced — **entropy** — turned out to describe something far larger than circuits and cables. It describes uncertainty itself, and by extension, the very process by which minds learn.
 
 Shannon defined entropy as a measure of surprise — the average amount of information produced by a random event. If you flip a fair coin, the outcome is unpredictable: one bit of entropy. If the coin is weighted to land on heads most of the time, the uncertainty — and thus the information you gain from watching it — drops. A perfectly rigged coin carries no information at all, because nothing new can be learned from it.
