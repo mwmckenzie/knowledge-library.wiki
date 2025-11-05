@@ -119,8 +119,7 @@ Data-driven insights including:
 
 ## 📞 Support & Contribution
 
-- **Questions**: Contact PMO at pmo@eucom.mil
-- **Issues**: Submit to [Issue Tracker](../issues)
+- **Questions** or **Issues**: Submit to [Issue Tracker](../issues)
 - **Contributions**: See [Contributing Guidelines](Contributing)
 - **Updates**: Check [Changelog](Changelog) for recent changes
 
