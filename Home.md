@@ -5,3 +5,4 @@ Welcome to the Knowledge Library wiki!
 ## Theories & Ideas
 
 - [[Entropy, Learning, and the Architecture of Effective Information]]
+- [[Modernization Project Management Tagging System]]
