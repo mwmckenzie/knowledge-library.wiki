@@ -8,6 +8,7 @@ Welcome to the comprehensive documentation for the Hierarchical Tagging and Proj
 - [Tagging System Overview](Tagging-System-Overview) - Understanding the hierarchical tagging approach
 - [Ontology Definition](Ontology-Definition) - Complete tag hierarchy reference
 - [Implementation Guide](Implementation-Guide) - Technical setup and integration
+- [[Implementation Guide (Node.js)]]
 
 ### Governance & Operations
 - [Governance Workflows](Governance-Workflows) - Automated project governance processes
@@ -22,6 +23,8 @@ Welcome to the comprehensive documentation for the Hierarchical Tagging and Proj
 ### Executive Overview & Examples
 - [Executive Overview](Executive-Overview)
 - [[Portfolio Health Report]]
+- [[Resource Matching Report]]
+- [[Technology Standardization Dashboard]]
 
 
 ---
