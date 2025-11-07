@@ -19,6 +19,10 @@ Welcome to the comprehensive documentation for the Hierarchical Tagging and Proj
 - [Examples & Templates](Examples-Templates) - Project templates and usage examples
 - [Dashboard Guide](Dashboard-Guide) - Using the governance dashboards
 
+### Executive Overview & Examples
+- [Executive Overview](Executive-Overview)
+
+
 ---
 
 ## 🎯 System Overview
