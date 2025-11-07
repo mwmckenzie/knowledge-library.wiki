@@ -21,6 +21,7 @@ Welcome to the comprehensive documentation for the Hierarchical Tagging and Proj
 
 ### Executive Overview & Examples
 - [Executive Overview](Executive-Overview)
+- [[Portfolio Health Report]]
 
 
 ---
