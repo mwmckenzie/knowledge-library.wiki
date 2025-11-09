@@ -29,119 +29,189 @@ Welcome to the comprehensive documentation for the Hierarchical Tagging and Proj
 
 ---
 
-## 🎯 System Overview
+## ✅ **Core Architecture**
 
-This system provides **intelligent project portfolio management** for government modernization and development efforts through:
+### **1. Hierarchical Tagging Foundation**
+```
+{Lifecycle}.Phase.{PhaseName}.{RelationType}.{9-Root-Path...}.{Identifier}
 
-### 1. Hierarchical Tagging System
-A semantic, namespace-based taxonomy that classifies and relates:
-- **Personnel** - Roles, skills, and competencies
-- **Frameworks** - Technologies and libraries
-- **Environments** - Development, deployment, and security contexts
-- **Projects** - Initiative types and categories
-- **Processes** - Methodologies and workflows
-- **Tooling** - Development and operations tools
-- **Knowledge** - Documentation and institutional learning
-- **DataModel** - Data structures and standards
-- **Systems** - Applications and infrastructure
+Where:
+  Lifecycle ∈ {Proposal, Blueprint, Implementation}
+  RelationType ∈ {Resource, Input, Governance, Deliverable}
+  9-Roots = Personnel, Frameworks, Environment, Project, Process, 
+            Tooling, Knowledge, DataModel, System
+```
 
-### 2. Automated Governance
-Intelligent workflows that:
-- Assess project proposals automatically
-- Match resources to requirements
-- Validate dependencies and compliance
-- Identify bottlenecks and risks
-- Route decisions based on complexity
+### **2. Progressive Lifecycle Evolution**
+```
+Proposal (high-level vision)
+    ↓ Carbon Copy + Refinement
+Blueprint (detailed plan)
+    ↓ Carbon Copy + Execution
+Implementation (actual work + assignments)
+```
 
-### 3. Strategic Analytics
-Data-driven insights including:
-- Pattern mining from historical projects
-- Bottleneck detection across resources and infrastructure
-- Framework consolidation opportunities
-- Predictive analytics for capacity planning
-- Quarterly portfolio reviews with recommendations
+### **3. Snapshot-Driven State Management**
+- Immutable snapshot history
+- Change event tracking
+- Real-time state calculation
+- Full auditability
 
----
+### **4. Dependency-Driven Phase States**
+```
+COMPLETE    ✅ All deliverables done
+ACTIVE      ⏳ Working now (requirements + assignments + partial work)
+READY       🟢 Can start (all requirements, no work yet)
+INTERRUPTED ⚠️ Was working, lost requirements (RECOVER!)
+WAITING     📋 Assembling requirements (STAGE!)
+```
 
-## 🚀 Getting Started
-
-### For New Users
-
-1. **Read** [Tagging System Overview](Tagging-System-Overview) to understand the foundation
-2. **Review** [Ontology Definition](Ontology-Definition) to learn the tag vocabulary
-3. **Explore** [Examples & Templates](Examples-Templates) for practical guidance
-4. **Access** [Dashboard Guide](Dashboard-Guide) to navigate the interface
-
-### For Developers
-
-1. **Follow** [Implementation Guide](Implementation-Guide) for technical setup
-2. **Reference** [API Reference](API-Reference) for integration
-3. **Study** example code in [Examples & Templates](Examples-Templates)
-
-### For Project Managers
-
-1. **Understand** [Governance Workflows](Governance-Workflows) for proposal routing
-2. **Master** [Resource Management](Resource-Management) for staffing projects
-3. **Use** [Dashboard Guide](Dashboard-Guide) for daily operations
-
-### For Executives
-
-1. **Review** [Analytics & Intelligence](Analytics-Intelligence) for strategic insights
-2. **Monitor** [Dashboard Guide](Dashboard-Guide) - Portfolio and Analytics tabs
-3. **Act** on quarterly recommendations from the system
+### **5. Reference Data Stores**
+```
+Personnel Registry    → Find qualified people
+Resource Catalog      → Find available environments/systems
+Knowledge Corpus      → Infer documentation needs
+Ontology Store        → Validate tags
+Governance Registry   → Route approvals
+Inference Rules       → Auto-derive requirements
+Historical Patterns   → Learn from past
+```
 
 ---
 
-## 💡 Key Use Cases
+## 🎯 **What Makes This Powerful**
 
-### Use Case 1: Submitting a New Project Proposal
-1. Create proposal with accurate tags and requirements
-2. System automatically assesses feasibility and matches resources
-3. Proposal routed to appropriate review level
-4. Decision notifications with detailed rationale
-5. Approved projects get automatic resource allocation
+### **Intelligence Through Inference**
+```
+Blueprint: "Need Python developer"
+    ↓ System infers
+"Also need: Python coding standards, FastAPI docs, pytest knowledge"
+```
 
-### Use Case 2: Resource Planning
-1. System detects over-allocation or capability gaps
-2. Generates resource contention resolution options
-3. Provides alternative staffing recommendations
-4. Tracks utilization across portfolio
+### **Constraints Through Tag Combinations**
+```
+Tags: Secret environment + Personnel requirement
+    ↓ Rule engine validates
+"All assigned personnel must have Secret clearance"
+```
 
-### Use Case 3: Strategic Portfolio Review
-1. Quarterly automated analysis of all projects
-2. Bottleneck detection and gap analysis
-3. Framework consolidation opportunities
-4. Executive dashboard with recommendations
-5. Decision tracking and action items
+### **Flexible Parallelism**
+```
+SecurityReview can run WHILE Development is ACTIVE
+Testing is WAITING for Development to COMPLETE
+Integration is INTERRUPTED and needs recovery
+```
 
----
+### **Semantic Clarity at Every Level**
+```
+INTERRUPTED = "Something broke - fix it!"
+WAITING = "Still building - be patient"
 
-## 🔗 Quick Links
-
-- [Tag Validator Tool](../tools/tag-validator) - Validate tags against ontology
-- [Proposal Submission Form](../forms/proposal-submission) - Submit new projects
-- [Resource Availability Dashboard](../dashboards/resource-availability) - View capacity
-- [Portfolio Health Dashboard](../dashboards/portfolio-health) - Overall metrics
-
----
-
-## 📞 Support & Contribution
-
-- **Questions** or **Issues**: Submit to [Issue Tracker](../issues)
-- **Contributions**: See [Contributing Guidelines](Contributing)
-- **Updates**: Check [Changelog](Changelog) for recent changes
+Very different mindsets, very different actions!
+```
 
 ---
 
-## 📊 Quick Stats
+## 🚀 **What This Enables**
 
-*Current portfolio metrics (auto-updated)*
+### **For Project Managers:**
+- Know exactly which phases can start today (READY)
+- See what's at risk (INTERRUPTED)
+- Understand what's coming (WAITING)
+- Track actual progress (ACTIVE → COMPLETE)
 
-- **Active Projects**: 24
-- **Personnel Capacity**: 84% utilized
-- **Governance Compliance**: 92%
-- **Framework Adoption**: 65%
+### **For Resource Managers:**
+- See all assignments across projects
+- Detect when resources lost from phases (INTERRUPTED alerts)
+- Find qualified replacements (Personnel Registry)
+- Optimize utilization across portfolio
+
+### **For Executives:**
+- Portfolio health at a glance
+- Bottleneck detection (many INTERRUPTED phases = systemic issue)
+- Pattern learning (Vue3 + FastAPI = 92% success rate)
+- Evidence-based workforce planning
+
+### **For Governance:**
+- Automated routing (ISSO.Approval required → route to Alex Kim)
+- Compliance tracking (Secret environment → clearance validation)
+- Audit trail (complete snapshot history)
 
 ---
 
-*Last Updated: 2026-07-01 | Version: 2.0*
+## 🎨 **Example in Action**
+
+```
+2026-09-20 14:00 Snapshot Analysis:
+
+Supply Chain Dashboard Project
+
+✅ COMPLETE
+   └─ DataModeling (Jane Doe) - Finished 2026-09-18
+      • ERD delivered ✅
+      • Data Dictionary delivered ✅
+
+⏳ ACTIVE  
+   └─ Development (Mike Chen, Sarah Johnson)
+      • Backend: 60% complete
+      • Frontend: 30% complete
+      • On track for 2026-10-15
+
+🟢 READY
+   └─ SecurityReview (Alex Kim assigned)
+      • All inputs from DataModeling ✅
+      • Can start immediately
+      • Recommend: Start now (parallel to Development)
+
+⚠️ INTERRUPTED - ACTION REQUIRED!
+   └─ Integration (LOST: John Smith)
+      • John reassigned to urgent project 2 hours ago
+      • At risk: 2 weeks of SAP integration work (70% complete)
+      • Options: Reassign Sarah (90% match) or Mike (85% match)
+      • Decision needed within 24 hours
+
+📋 WAITING
+   ├─ Testing
+   │   Need: Development completion (est. 3 weeks)
+   │   Need: QA Engineer assignment
+   │
+   └─ Deployment
+       Need: Testing completion
+       Need: SecurityReview approval
+       Need: Production environment
+```
+
+**System automatically:**
+- Detected John's reassignment
+- Calculated Integration now INTERRUPTED
+- Found qualified replacements from Personnel Registry
+- Alerted project manager with recovery options
+- Updated downstream phase impact (Testing still WAITING, which is fine)
+
+---
+
+## 💡 **The Elegance**
+
+### **Simple Rules, Complex Behavior**
+- Tag presence/absence = state
+- Snapshot = truth at a moment
+- History = evolution over time
+- Rules engine = intelligence
+
+### **Self-Documenting**
+```
+Implementation.Phase.Development.Resource.Personnel.Developer.Backend.FastAPI.MikeChen_67890
+```
+You can READ this tag and know:
+- Implementation lifecycle
+- Development phase  
+- Resource requirement
+- Backend FastAPI developer
+- Mike Chen assigned
+
+### **Adaptive**
+- Add new phase? Just add tags, dependencies emerge
+- Change technology? Update Blueprint, Implementation adapts
+- Lose resource? State automatically recalculates to INTERRUPTED
+- Complete deliverable? Phase automatically transitions to COMPLETE
+
