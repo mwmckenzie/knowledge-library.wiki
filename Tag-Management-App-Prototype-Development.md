@@ -18,8 +18,6 @@ I'll create artifacts for all the key files we've developed. Let me organize the
 
 2. **[[Ontology Prototype SETUP.md]]** - Step-by-step installation instructions for recreating the prototype on any system
 
-3. **[[Ontology Prototype Current-Tag-Model.md]]** - Comprehensive design document we created earlier (already in artifacts)
-
 ### 🔧 Configuration Pages
 
 4. **[[Ontology Prototype package.json]]** - Updated with correct Commander version (14.0.2) and all dependencies
