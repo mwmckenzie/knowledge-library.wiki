@@ -28,6 +28,7 @@ Welcome to the comprehensive documentation for the Hierarchical Tagging and Proj
 
 ### Development
 - [[Tag System Refinement]]
+- [[Tag Management App Prototype Development]]
 
 
 ---
