@@ -1,3 +1,5 @@
+# package.json
+```json
 {
   "name": "ontology-prototype",
   "version": "2.0.0",
@@ -46,3 +48,4 @@
     "npm": ">=9.0.0"
   }
 }
+```
